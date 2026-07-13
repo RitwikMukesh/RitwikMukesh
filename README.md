@@ -25,6 +25,3 @@ Audited a promotional campaign to separate real ROI from vanity metrics, and fla
 Sanitised 5,000 rows of corrupted warehouse asset logs to trace fulfilment delays back to specific equipment failure hotspots.
 
 ---
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=RitwikMukesh&show_icons=true&hide_border=true&theme=default)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=RitwikMukesh&layout=compact&hide_border=true)
